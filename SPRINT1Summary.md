@@ -1,6 +1,5 @@
 ### Return [Home](Home)
 
-### [Sprint 1 Website](https://g003-cardgamesim-sprint1.herokuapp.com/)
 
 # Summary
 
