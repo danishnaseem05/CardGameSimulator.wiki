@@ -9,11 +9,7 @@ The Team:
 
 Project Management
 
-* [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2474470)
-
 * Microsoft Teams used for Communication
-
-* [Current Sprint Website](https://g003-cardgamesim-sprint3.herokuapp.com/)
 
 Available pages:
 
