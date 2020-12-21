@@ -435,7 +435,7 @@ Daniel and Danish's UI of Cards Shown:
 		* Working on learning Action Cable and implementing account stories (hidden passwords, invalid credentials, Dashboard reach-ability)
 * Daniel
 	* What was done?
-		* Updated rails. Pair programming  with Danish on Visualizing Decks. Only have hashs right now
+		* Updated rails. Pair programming  with Danish on Visualizing Decks. Only have hashes right now
 		* Also began learning Action Cable
 	* What impediments?
 		* Not full impediment, but stuck understanding at how ruby is calling the JS
@@ -479,9 +479,9 @@ Daniel and Danish's UI of Cards Shown:
   * This will be done on a feature branch to verify compatibility with existing components
   * Decided that members will all need to do research on ActionCable and websockets in general
     * [Action Cable Overview](https://guides.rubyonrails.org/action_cable_overview.html)
-* Went through [PivotalTracker](https://www.pivotaltracker.com/n/projects/2474470) and re-evaluated user stories
+* Went through Pivotal Tracker and re-evaluated user stories
   * Decided to move some stories that were less relevant to an MVP to the Icebox
-  * Generated new user stories that can be found on [Pivotal](https://www.pivotaltracker.com/n/projects/2474470)
+  * Generated new user stories
   * Begun adding items to next sprint and assigning tasks
 
 # 2020-11-10 Virtual Meeting  
