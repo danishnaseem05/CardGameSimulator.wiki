@@ -1,7 +1,5 @@
 ### Return [Home](Home)
 
-### [Sprint 2 Website](https://g003-cardgamesim-sprint2.herokuapp.com/)
-
 # Summary
 
 * What Features were finished/unfinished
@@ -11,7 +9,6 @@
 	* Cucumber tests not done on UI display of piles
 		* JS too difficult to work with directly on Cucumber
 			* A lot of time went into researching and attempting to create these tests
-			* Communicated difficulties to team, documented [here](https://github.com/UIOWAjohnsonhj/Team3_SELT2020/issues/41)
 		* Functionality done, but testing not there
 		* Not integrated with the base gameboard UI
 		* Without gameboard integration, made a route to a different page on current Rooms page
@@ -33,7 +30,7 @@
 	* PR reviews and Documentation need more planning
 * What we will be doing better going forward
 	* To deal with technical issues:
-		* Will be using Github Issues to better track what problems people have
+		* Will be using GitHub Issues to better track what problems people have
 		* Easier to track technical issues and to keep a running list of bugs
 	* Going into more detail on your work during the meetings. Template to follow:
 		* what you did 
