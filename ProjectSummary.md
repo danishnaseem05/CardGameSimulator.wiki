@@ -1,7 +1,6 @@
 ### Return [Home](Home)
 
-### [Pivotal Tracker](https://www.pivotaltracker.com/n/projects/2474470)
-
+### **_TODO: update the final product link below_**
 ### [Final Product](https://g003-cardgamesim-sprint3.herokuapp.com/)
 
 # Project Summary
